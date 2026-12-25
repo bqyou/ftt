@@ -31,7 +31,7 @@
 
 .previous-button {
   background-color: #ff9800; /* Orange button */
-  color: white;
+  color: rgb(0, 0, 0);
 }
 
 .previous-button:hover {
@@ -41,7 +41,7 @@
 
 .start-button {
   background-color: #4caf50; /* Green button */
-  color: white;
+  color: rgb(0, 0, 0);
 }
 
 .start-button:hover {
@@ -51,7 +51,7 @@
 
 .exit-button {
   background-color: #f52b2b; /* Red button */
-  color: white;
+  color: rgb(0, 0, 0);
 }
 
 .exit-button:hover {
@@ -88,4 +88,12 @@
   font-weight: bold;
   font-size: 24px;
   margin-bottom: 20px;
+}
+
+
+body {
+  margin: 15;
+  background-color: #706f6f; /* Dark grey */
+  color: rgb(0, 0, 0);
+  font-family: Arial, sans-serif;
 }
