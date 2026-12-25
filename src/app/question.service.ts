@@ -10,14 +10,14 @@ export class QuestionService {
     const shuffledQuestions = this.shuffleArray(this.questions);
     return shuffledQuestions.slice(0, count).map(q => ({
       ...q,
-      choices: this.shuffleArray(q.choices)
+      choices: q.keepChoiceOrder ? q.choices : this.shuffleArray(q.choices)
     }));
   }
 
   getInfiniteShuffledQuestions(): Question[] {
     return this.shuffleArray(this.questions).map(q => ({
       ...q,
-      choices: this.shuffleArray(q.choices)
+      choices: q.keepChoiceOrder ? q.choices : this.shuffleArray(q.choices)
     }));
   }
 

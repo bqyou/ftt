@@ -29,7 +29,8 @@ export class UnlimitedComponent implements OnInit {
   }
 
   private shuffleChoices() {
-    this.displayedChoices = shuffleArray(this.questions[this.currentIndex].choices);
+    const question = this.questions[this.currentIndex];
+    this.displayedChoices = question.keepChoiceOrder ? question.choices : shuffleArray(question.choices);
   }
 
   selectAnswer(answerId: string) {
